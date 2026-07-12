@@ -1,0 +1,174 @@
+{
+  "Food": [
+    "Restaurant",
+    "Street Food",
+    "Cafe",
+    "Coffee",
+    "Tea",
+    "Snacks",
+    "Bakery",
+    "Online Order",
+    "Groceries",
+    "Fruits & Vegetables",
+    "Dairy",
+    "Sweets",
+    "Beverages",
+    "Office Cafeteria"
+  ],
+  "Transportation": [
+    "Cab",
+    "Auto",
+    "Metro",
+    "Bus",
+    "Train",
+    "Flight",
+    "Fuel",
+    "Parking",
+    "Toll",
+    "Bike Taxi",
+    "Car Rental",
+    "Maintenance"
+  ],
+  "Shopping": [
+    "Clothing",
+    "Footwear",
+    "Accessories",
+    "Electronics",
+    "Mobile",
+    "Laptop",
+    "Home Decor",
+    "Furniture",
+    "Kitchen",
+    "Books",
+    "Gifts",
+    "Stationery"
+  ],
+  "Bills & Utilities": [
+    "Electricity",
+    "Water",
+    "Gas",
+    "Internet",
+    "Mobile Recharge",
+    "DTH",
+    "Rent",
+    "Maintenance",
+    "Insurance"
+  ],
+  "Health & Medical": [
+    "Doctor",
+    "Medicines",
+    "Hospital",
+    "Lab Tests",
+    "Dental",
+    "Vision",
+    "Health Insurance",
+    "Fitness"
+  ],
+  "Entertainment": [
+    "Movies",
+    "OTT Subscription",
+    "Music",
+    "Games",
+    "Events",
+    "Theme Park",
+    "Streaming",
+    "Hobbies"
+  ],
+  "Travel": [
+    "Hotel",
+    "Homestay",
+    "Vacation",
+    "Sightseeing",
+    "Travel Insurance",
+    "Visa",
+    "Local Transport",
+    "Travel Shopping"
+  ],
+  "Education": [
+    "Course",
+    "Books",
+    "Certification",
+    "Tuition",
+    "Workshop",
+    "Exam Fee",
+    "Software"
+  ],
+  "Family": [
+    "Kids",
+    "Parents",
+    "Spouse",
+    "Childcare",
+    "School Fees",
+    "Toys",
+    "Baby Products",
+    "Family Gifts"
+  ],
+  "Personal Care": [
+    "Salon",
+    "Spa",
+    "Cosmetics",
+    "Skincare",
+    "Haircare",
+    "Toiletries",
+    "Laundry"
+  ],
+  "Work": [
+    "Office Meals",
+    "Business Travel",
+    "Office Supplies",
+    "Software",
+    "Coworking",
+    "Client Meeting",
+    "Professional Membership"
+  ],
+  "Home": [
+    "Cleaning",
+    "Repairs",
+    "Appliances",
+    "Household Items",
+    "Security",
+    "Gardening",
+    "Home Services"
+  ],
+  "Finance": [
+    "Loan EMI",
+    "Credit Card Payment",
+    "Investment",
+    "Mutual Fund",
+    "Stocks",
+    "NPS",
+    "PPF",
+    "Tax",
+    "Bank Charges"
+  ],
+  "Pets": [
+    "Food",
+    "Vet",
+    "Accessories",
+    "Grooming",
+    "Medicine"
+  ],
+  "Donations": [
+    "Charity",
+    "Religious",
+    "Fundraiser",
+    "NGO"
+  ],
+  "Subscriptions": [
+    "Netflix",
+    "Amazon Prime",
+    "Spotify",
+    "YouTube Premium",
+    "Cloud Storage",
+    "AI Tools",
+    "Software Subscription"
+  ],
+  "Miscellaneous": [
+    "Cash Withdrawal",
+    "Transfer",
+    "Penalty",
+    "Fine",
+    "Unexpected",
+    "Other"
+  ]
+}
